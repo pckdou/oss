@@ -14,3 +14,4 @@
 | 10 | 멀티 플랫폼 배포 자동화 (Vercel + GCP Cloud Run) | [week10](week10/README.md) |
 | 11 | Feature Flags 및 점진적 배포 | [week11](week11/README.md) |
 | 12 | Shift-Left 테스트 자동화 | [week12](week12/README.md) |
+| 13 | Lean Startup 실험 운영 | [week13](week13/README.md) |
